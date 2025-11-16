@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Mishra - Portfolio</title>
+    <meta name="description" content="Portfolio of Aditya Mishra - IT Student | Web Developer">
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md shadow-sm z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#home" class="text-2xl font-bold text-indigo-600 hover:text-indigo-700 transition-colors">
+                    AM..
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-indigo-600 transition-colors">Home</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-indigo-600 transition-colors">About</a>
+                    <a href="#projects" class="nav-link text-gray-700 hover:text-indigo-600 transition-colors">Projects</a>
+                    <a href="#experience" class="nav-link text-gray-700 hover:text-indigo-600 transition-colors">Experience</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-indigo-600 transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden text-gray-700 focus:outline-none" id="mobile-menu-btn">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="hidden md:hidden bg-white border-t" id="mobile-menu">
+            <div class="container mx-auto px-6 py-4 space-y-4">
+                <a href="#home" class="block text-gray-700 hover:text-indigo-600 transition-colors">Home</a>
+                <a href="#about" class="block text-gray-700 hover:text-indigo-600 transition-colors">About</a>
+                <a href="#projects" class="block text-gray-700 hover:text-indigo-600 transition-colors">Projects</a>
+                <a href="#experience" class="block text-gray-700 hover:text-indigo-600 transition-colors">Experience</a>
+                <a href="#contact" class="block text-gray-700 hover:text-indigo-600 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-50 via-white to-purple-50 pt-20">
+        <div class="container mx-auto px-6 py-20">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1 text-center md:text-left fade-in">
+                    <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-4">
+                        Hi, I'm <span class="text-indigo-600">Aditya Mishra</span>
+                    </h1>
+                    <p class="text-2xl md:text-3xl text-gray-600 mb-2">IT Student | Web Developer</p>
+                    <p class="text-lg text-gray-500 mb-8 italic">"Turning ideas into clean, functional web experiences."</p>
+                    <a href="#projects" class="inline-block bg-indigo-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-indigo-700 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
+                        View Projects
+                    </a>
+                </div>
+               <div class="flex-1 flex justify-center fade-in-delay">
+    <div class="relative">
+        <div class="w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-br from-indigo-400 to-purple-500 p-1 shadow-2xl">
+            <div class="w-full h-full rounded-full bg-gray-200 flex items-center justify-center overflow-hidden">
+                <img src="images/profilepic.jpeg" alt="Profile Picture" class="w-full h-full object-cover">
+            </div>
+        </div>
+        <div class="absolute -bottom-4 -right-4 bg-indigo-600 text-white p-4 rounded-full shadow-lg animate-bounce">
+            <i class="fas fa-code text-2xl"></i>
+        </div>
+    </div>
+</div>
+
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-gray-400 hover:text-indigo-600 transition-colors">
+                <i class="fas fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-4">About Me</h2>
+            <div class="w-24 h-1 bg-indigo-600 mx-auto mb-12"></div>
+
+            <div class="max-w-4xl mx-auto">
+                <p class="text-lg text-gray-700 text-center mb-12 leading-relaxed">
+                    I am a third-year Information Technology student at Thakur College
+                    of Engineering and Technology, with hands-on experience in
+                    developing web projects using HTML, CSS, Bootstrap, JavaScript,
+                    TypeScript, React, Node.js, Express, and MongoDB.
+                </p>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-6 text-center">Skills & Technologies</h3>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="skill-badge bg-indigo-100 text-indigo-700 px-6 py-3 rounded-full font-medium hover:bg-indigo-200 transition-colors">
+                        <i class="fab fa-js-square mr-2"></i>HTML
+                    </span>
+                    <span class="skill-badge bg-blue-100 text-blue-700 px-6 py-3 rounded-full font-medium hover:bg-blue-200 transition-colors">
+                        <i class="fab fa-react mr-2"></i>CSS
+                    </span>
+                    <span class="skill-badge bg-orange-100 text-orange-700 px-6 py-3 rounded-full font-medium hover:bg-orange-200 transition-colors">
+                        <i class="fab fa-java mr-2"></i>JavaScript
+                    </span>
+                    <span class="skill-badge bg-cyan-100 text-cyan-700 px-6 py-3 rounded-full font-medium hover:bg-cyan-200 transition-colors">
+                        <i class="fab fa-docker mr-2"></i>ReactJS
+                    </span>
+                    <span class="skill-badge bg-teal-100 text-teal-700 px-6 py-3 rounded-full font-medium hover:bg-teal-200 transition-colors">
+                        <i class="fas fa-database mr-2"></i>Prisma
+                    </span>
+                    <span class="skill-badge bg-cyan-100 text-cyan-700 px-6 py-3 rounded-full font-medium hover:bg-cyan-200 transition-colors">
+                        <i class="fab fa-docker mr-2"></i>MongoDB
+                    </span>
+                    <span class="skill-badge bg-cyan-100 text-cyan-700 px-6 py-3 rounded-full font-medium hover:bg-cyan-200 transition-colors">
+                        <i class="fab fa-docker mr-2"></i>Express.js
+                    </span>
+                    <span class="skill-badge bg-cyan-100 text-cyan-700 px-6 py-3 rounded-full font-medium hover:bg-cyan-200 transition-colors">
+                        <i class="fab fa-docker mr-2"></i>Docker
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-4">My Projects</h2>
+            <div class="w-24 h-1 bg-indigo-600 mx-auto mb-12"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <!-- Project 1: Dictionary App -->
+                <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <i class="fas fa-book text-6xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Dictionary App</h3>
+                        <p class="text-gray-600 mb-4">
+                            A modern dictionary application built with ReactJS, featuring word definitions, pronunciations, and example usage.
+                        </p>
+                        <div class="flex gap-4">
+                            <a href="#" class="flex-1 bg-indigo-600 text-white text-center py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                                Live Demo
+                            </a>
+                            <a href="#" class="flex-1 bg-gray-800 text-white text-center py-2 rounded-lg hover:bg-gray-900 transition-colors">
+                                <i class="fab fa-github mr-2"></i>GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Swaad Di Gaddi -->
+                <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-red-600 flex items-center justify-center">
+                        <i class="fas fa-utensils text-6xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Swaad Di Gaddi – Punjabi Food Website</h3>
+                        <p class="text-gray-600 mb-4">
+                            A vibrant food ordering website showcasing authentic Punjabi cuisine with an intuitive user interface and seamless ordering experience.
+                        </p>
+                        <div class="flex gap-4">
+                            <a href="#" class="flex-1 bg-indigo-600 text-white text-center py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                                Live Demo
+                            </a>
+                            <a href="#" class="flex-1 bg-gray-800 text-white text-center py-2 rounded-lg hover:bg-gray-900 transition-colors">
+                                <i class="fab fa-github mr-2"></i>GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Student Resources Portal -->
+                <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-emerald-600 flex items-center justify-center">
+                        <i class="fas fa-graduation-cap text-6xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Student Resources Portal</h3>
+                        <p class="text-gray-600 mb-4">
+                            A comprehensive platform for students to access educational resources, track learning progress, and manage study materials efficiently.
+                        </p>
+                        <div class="flex gap-4">
+                            <a href="#" class="flex-1 bg-indigo-600 text-white text-center py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                                Live Demo
+                            </a>
+                            <a href="#" class="flex-1 bg-gray-800 text-white text-center py-2 rounded-lg hover:bg-gray-900 transition-colors">
+                                <i class="fab fa-github mr-2"></i>GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Dockerized Dynamic Website -->
+              <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+    <div class="h-48 bg-gradient-to-br from-purple-400 to-indigo-600 flex items-center justify-center">
+        <i class="fas fa-user-circle text-6xl text-white opacity-80"></i>
+    </div>
+    <div class="p-6">
+        <h3 class="text-2xl font-bold text-gray-900 mb-3">My Personal Portfolio Website</h3>
+        <p class="text-gray-600 mb-4">
+            A fully responsive and modern personal portfolio showcasing my projects, skills, experience, and achievements with smooth animations and a clean UI.
+        </p>
+        <div class="flex gap-4">
+            <a href="http://127.0.0.1:5500/index.html#" target="_blank" class="flex-1 bg-indigo-600 text-white text-center py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                Live Demo
+            </a>
+            <a href="#" class="flex-1 bg-gray-800 text-white text-center py-2 rounded-lg hover:bg-gray-900 transition-colors">
+                <i class="fab fa-github mr-2"></i>GitHub
+            </a>
+        </div>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-4">Experience & Achievements</h2>
+            <div class="w-24 h-1 bg-indigo-600 mx-auto mb-12"></div>
+
+            <div class="max-w-4xl mx-auto space-y-8">
+                <div class="achievement-card bg-gradient-to-r from-blue-50 to-cyan-50 rounded-lg p-6 shadow-md hover:shadow-lg transition-all duration-300 border-l-4 border-blue-600">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-blue-600 text-white p-3 rounded-full">
+                            <i class="fas fa-graduation-cap text-xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">HyperVerge Academy</h3>
+                            <p class="text-gray-600">I have gained strong technical and professional skills through my learning
+journey at HyperVerge Academy, a self-learning platform guided by expert
+mentors. I prefer backend development with Node.js and have also
+worked with HTML, CSS, JavaScript, and Python for problem-solving.
+Along with technical growth, I have developed core industry skills to
+become more confident, adaptable, and industry-ready.
+</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-4">Get In Touch</h2>
+            <div class="w-24 h-1 bg-indigo-600 mx-auto mb-12"></div>
+
+            <div class="max-w-2xl mx-auto">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-600">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-600">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-600"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-indigo-600 text-white py-3 rounded-lg font-semibold hover:bg-indigo-700">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <div class="mt-12 text-center">
+    <p class="text-gray-600 mb-6">Connect with me on social media</p>
+    <div class="flex justify-center gap-6">
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/aditya-mishra-660869294/" 
+           target="_blank"
+           class="social-link bg-indigo-600 text-white p-4 rounded-full hover:bg-indigo-700 flex items-center gap-2">
+            <i class="fab fa-linkedin-in text-2xl"></i>
+            <span>LinkedIn</span>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/Aditya29-alt" 
+           target="_blank"
+           class="social-link bg-gray-800 text-white p-4 rounded-full hover:bg-gray-900 flex items-center gap-2">
+            <i class="fab fa-github text-2xl"></i>
+            <span>GitHub</span>
+        </a>
+
+    </div>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-400">&copy; 2024 Aditya Mishra. All rights reserved.</p>
+            <p class="text-gray-500 text-sm mt-2">Built with passion and attention to detail</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
